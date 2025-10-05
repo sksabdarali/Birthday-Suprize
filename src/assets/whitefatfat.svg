@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <rect width="120" height="120" rx="20" fill="transparent" />
+  <g transform="translate(60,60)">
+    <!-- chubby white body -->
+    <ellipse cx="0" cy="6" rx="34" ry="28" fill="#ffffff" stroke="#e6e6e6" stroke-width="1" />
+    <!-- cheeks -->
+    <circle cx="-12" cy="4" r="4.2" fill="#ffd6e8" opacity="0.95" />
+    <circle cx="12" cy="4" r="4.2" fill="#ffd6e8" opacity="0.95" />
+    <!-- eyes -->
+    <circle cx="-8" cy="-2" r="2.2" fill="#222" />
+    <circle cx="8" cy="-2" r="2.2" fill="#222" />
+    <!-- mouth -->
+    <path d="M -6 6 Q 0 11 6 6" fill="none" stroke="#b02e5c" stroke-width="1.6" stroke-linecap="round" />
+    <!-- tiny sparkle -->
+    <g transform="translate(-26,-18)">
+      <rect x="-2" y="-6" width="4" height="12" fill="#fff" opacity="0.9" transform="rotate(20)" />
+    </g>
+  </g>
+</svg>
